@@ -1,0 +1,6 @@
+{
+  "name": "Nông Sản Tú Đức",
+  "description": "Tinh hoa nông sản Tây Nguyên & Nam Bộ — Tươi sạch từ vườn đến bàn ăn. Mua sắm đặc sản chuẩn VietGAP/Hữu cơ và đăng ký tư vấn kỹ thuật nông nghiệp bền vững.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
